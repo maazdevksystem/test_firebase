@@ -4,8 +4,46 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+            
+<!-- FIREBASE -->
+
+<script src="https://www.gstatic.com/firebasejs/8.8.1/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.8.1/firebase-analytics.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.8.1/firebase-firestore.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.8.1/firebase-auth.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.8.1/firebase-storage.js"></script>
+
+    <link rel="stylesheet" href="./userstyle.css">
 </head>
 <body>
-    
+
+
+    <!-- authenciation  -->
+
+    <!-- sign up -->
+
+
+    <h1 class="text-center text-5xl font-semibold py-3">lOGIN</h1>
+
+    <div class="container">
+        <input id="email" type="text" placeholder="Enter the email">
+        <input id="password" type="password" placeholder="Enter the password">
+        <span style="text-align: right;">Alreadu have an account ? <a href="./userregister.html">Sign up</a> </span>
+        <button onclick="myfun()">Submit</button>
+    </div>
+
+    <!-- <div class="container flex flex-col py-5  gap-2  items-center justify-center">
+        <input class="w-100 h-[50px] border-2 indent-[10px]" type="text" placeholder="Enter Your Email">
+        <input class="w-100 h-[50px] border-2 indent-[10px]" type="text" placeholder="Enter Your password">
+        <span class="text-start">Alreay have an accountn ? <a href="./login.html"></a></span>
+        <button class="w-100 h-[50px] bg-black text-white border-2 h-[30px] "  onclick="myfun()">Send</button>
+    </div>     -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="./api.js"></script>
+ 
+    <script src="./login.js"></script>
 </body>
 </html>

@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
 
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
             
 <!-- FIREBASE -->
 
@@ -24,7 +26,7 @@
     <!-- sign up -->
 
 
-    <h1>Sign Up</h1>
+    <h1 class="text-center text-5xl font-semibold py-3">Sign Up</h1>
 
     <div class="container">
         <input id="email" type="text" placeholder="Enter the email">
@@ -33,7 +35,12 @@
         <button onclick="myfun()">Submit</button>
     </div>
 
-    
+    <!-- <div class="container flex flex-col py-5  gap-2  items-center justify-center">
+        <input class="w-100 h-[50px] border-2 indent-[10px]" type="text" placeholder="Enter Your Email">
+        <input class="w-100 h-[50px] border-2 indent-[10px]" type="text" placeholder="Enter Your password">
+        <span class="text-start">Alreay have an accountn ? <a href="./login.html"></a></span>
+        <button class="w-100 h-[50px] bg-black text-white border-2 h-[30px] "  onclick="myfun()">Send</button>
+    </div>     -->
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
     <script src="./api.js"></script>
     <script src="./userregister.js"></script>

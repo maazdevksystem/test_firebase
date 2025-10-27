@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./userstyle.css">
+
+    <!-- FIREBASE -->
+
+<script src="https://www.gstatic.com/firebasejs/8.8.1/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.8.1/firebase-analytics.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.8.1/firebase-firestore.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.8.1/firebase-auth.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.8.1/firebase-storage.js"></script>
+
+</head>
+<body>
+
+
+    <h1>welcome the full data...</h1>
+
+
+        <div class="container">
+        <input id="name" type="text" placeholder="Enter the Name">
+        <input id="fname" type="password" placeholder="Enter the Fathername">
+        <input id="age" type="number" placeholder="Enter the age">
+        <input id="cnic" type="password" placeholder="Enter the Cnic">
+        <input id="address" type="text" placeholder="Enter the Address">
+        <input id="phoneno" type="number" placeholder="Enter the phone no">
+        <input id="occuption" type="text" placeholder="Enter the occuption">
+        <button onclick="getfulldata()">Submit</button>
+ 
+    </div>
+    
+
+
+    <script src="./api.js"></script>
+    <script src="./home.js"></script>
+</body>
+</html>
